@@ -10,6 +10,7 @@ public class AreaCirculo {
 		System.out.print("Área do circulo: ");
 		System.out.print(3.14*(raio*raio));
 
+		in.close();
 	}
 
 }

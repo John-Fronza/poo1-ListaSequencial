@@ -10,6 +10,7 @@ public class MetrosCentimetros {
 		System.out.print("A medida informada em centimetros: ");
 		System.out.print(cm*100);
 
+		in.close();
 	}
 
 }

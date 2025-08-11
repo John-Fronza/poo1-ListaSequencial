@@ -21,6 +21,7 @@ public class PesoIdealGeneros {
 			System.out.print("Gênero inválido");
 		}
 		
+		in.close();
 	}
 
 }

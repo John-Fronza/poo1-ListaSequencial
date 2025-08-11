@@ -1,0 +1,27 @@
+package lista1;
+import java.util.Scanner;
+
+public class Tinta2 {
+	public static void main(String[] args) {
+		Scanner in = new Scanner(System.in);
+		
+		System.out.print("Informe a área que vai ser pintada: ");
+		double area = in.nextDouble();
+		double litros = area/6;
+		double latas = Math.ceil(area/18);
+		double custolatas = latas*80;
+		double galoes = Math.ceil(area/3.6);
+		double custogaloes = latas*25;
+		
+		System.out.print("Quantidade de latas a serem compradas: ");
+		System.out.println(latas);
+		System.out.print("Preço total das latas: ");
+		System.out.print(custolatas);
+		System.out.print("Quantidade de latas a serem compradas: ");
+		System.out.println(latas);
+		System.out.print("Preço total das latas: ");
+		System.out.print(custogaloes);
+
+	}
+
+}

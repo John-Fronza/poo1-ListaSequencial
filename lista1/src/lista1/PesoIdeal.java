@@ -10,6 +10,7 @@ public class PesoIdeal {
 		System.out.print("Seu peso ideal: ");
 		System.out.print((72.7*altura)-58);
 
+		in.close();
 	}
 
 }

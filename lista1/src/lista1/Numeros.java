@@ -18,8 +18,7 @@ public class Numeros {
 		System.out.print("o terceiro elevado ao cubo: ");
 		System.out.println(num3*num3*num3);
 
-
-
+		in.close();
 	}
 
 }

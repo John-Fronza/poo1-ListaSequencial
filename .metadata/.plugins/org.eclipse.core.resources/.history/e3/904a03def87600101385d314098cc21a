@@ -1,0 +1,19 @@
+package lista1;
+import java.util.Scanner;
+
+public class Peixe {
+	public static void main(String[] args) {
+		Scanner in = new Scanner(System.in);
+		
+		System.out.print("Informe quantos quilos de pexe foram pescados: ");
+		double peso = in.nextDouble();
+		
+		if (peso>50) {
+			System.out.println("Peso excedente");
+		} else {
+			System.out.print("Gênero inválido");
+		}
+		
+	}
+
+}

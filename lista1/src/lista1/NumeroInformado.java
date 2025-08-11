@@ -9,6 +9,7 @@ public class NumeroInformado {
 		double num = in.nextDouble();
 		System.out.print("O número informado foi: " + num);
 		
+		in.close();
 	}
 
 }

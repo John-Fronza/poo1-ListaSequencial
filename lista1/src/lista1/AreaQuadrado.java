@@ -10,6 +10,7 @@ public class AreaQuadrado {
 		System.out.print("Área do quadrado: ");
 		System.out.print(aresta*aresta);
 
+		in.close();
 	}
 
 }

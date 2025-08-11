@@ -12,6 +12,7 @@ public class Soma {
 		System.out.print("A soma dos números informados é: ");
 		System.out.print(num1+num2);
 		
+		in.close();
 	}
 
 }

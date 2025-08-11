@@ -15,6 +15,8 @@ public class Media {
 		double nota4 = in.nextDouble();
 		System.out.print("A média das notas informadas é: ");
 		System.out.print((nota1+nota2+nota3+nota4)/4);
+		
+		in.close();
 	}
 
 }

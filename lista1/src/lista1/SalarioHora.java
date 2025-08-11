@@ -12,6 +12,7 @@ public class SalarioHora {
 		System.out.print("Salário total do mês: ");
 		System.out.print(salariohora*horas);
 
+		in.close();
 	}
 
 }

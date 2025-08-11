@@ -10,6 +10,7 @@ public class Graus {
 		System.out.print("A temperatura informada em graus Celsius: ");
 		System.out.print(5*(grausF-32)/9);
 
+		in.close();
 	}
 
 }
