@@ -1,0 +1,11 @@
+package lista1;
+import java.util.Scanner;
+
+public class NumeroInformado {
+
+	public static void main(String[] args) {
+		System.out.println("Informe um número: ");
+		
+	}
+
+}
