@@ -1,0 +1,21 @@
+package lista1;
+import java.util.Scanner;
+
+public class PesoIdealGeneros {
+	public static void main(String[] args) {
+		Scanner in = new Scanner(System.in);
+		
+		System.out.print("Informe seu genero M/F: ");
+		String genero = in.nextLine();
+		System.out.print("Informe a sua altura: ");
+		double altura = in.nextDouble();
+		System.out.print("Seu peso ideal: ");
+		if (genero.equalsIgnoreCase("m")) {
+			System.out.print((72.7*altura)-58);
+		} else {
+			System.out.print((62.1*altura)-44.7);
+		}
+
+	}
+
+}

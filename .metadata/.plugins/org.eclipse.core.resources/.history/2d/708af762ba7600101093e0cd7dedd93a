@@ -1,0 +1,19 @@
+package lista1;
+import java.util.Scanner;
+
+public class Numeros {
+	public static void main(String[] args) {
+		Scanner in = new Scanner(System.in);
+		
+		System.out.print("Informe um número inteiro: ");
+		int num1 = in.nextInt();
+		System.out.print("Informe outro número inteiro: ");
+		int num2 = in.nextInt();
+		System.out.print("Informe um número real: ");
+		float num3 = in.nextFloat();
+		System.out.print(": ");
+		System.out.print(salariohora*horas);
+
+	}
+
+}
